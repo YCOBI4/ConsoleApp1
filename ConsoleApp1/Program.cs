@@ -21,3 +21,4 @@ int main()
     cout << "Сумма ряда Тейлора:" << endl;
     cout << sum << endl;
 }
+//Коммит 3
